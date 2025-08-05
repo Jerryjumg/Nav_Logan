@@ -8,10 +8,12 @@
 import SwiftUI
 
 @main
-struct Nav_LoganApp: App {
+struct LoganAirportMapApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            NavigationView {
+                ContentView()
+            }
         }
     }
 }
